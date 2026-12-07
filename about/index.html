@@ -6,6 +6,8 @@
 <title>About | Bhavishwa</title>
 <meta name="description" content="Bhavishwa is an innovation and indigenisation house in Pune, India. From space tech to quantum, bio, agri, chem and semiconductor tech, we create, protect and distribute ideas and IP, and help them grow into industries.">
 <meta name="theme-color" content="#10142E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="About | Bhavishwa">
 <meta property="og:description" content="India’s venture house for indigenous deep tech. Seven ventures, thirteen technology frontiers and open channels for entrepreneurs, startups, industry and institutions.">
@@ -114,7 +116,7 @@ main{display:block;padding-top:var(--header-h)}
 .site-header{position:fixed;top:0;left:0;right:0;z-index:60;padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--field-line)}
 .site-header__inner{height:var(--header-h);display:flex;align-items:center;gap:1.25rem}
 .brand{display:inline-flex;align-items:center;gap:.6rem;color:var(--field-text);text-decoration:none;font-family:var(--font-display);font-weight:500;font-size:1.3rem;letter-spacing:-.02em;flex:none}
-.brand svg{width:34px;height:34px;flex:none}
+.brand .logo{width:34px;height:34px;flex:none}
 .brand:hover{text-decoration:none}
 .site-nav{margin-inline-start:auto}
 .site-nav ul{display:flex;gap:.1rem;list-style:none;margin:0;padding:0}
@@ -146,7 +148,6 @@ main{display:block;padding-top:var(--header-h)}
 .ring--outer{stroke:var(--field-line-strong)}
 .ring--partner{stroke:var(--field-line-strong);stroke-dasharray:2 9;stroke-linecap:round}
 .tick{stroke:var(--field-line);stroke-width:1.2}
-.core-ring{fill:none;stroke:#6C4CF1;stroke-width:8.5}
 .core-trail{fill:none;stroke:var(--signal);stroke-width:4;stroke-linecap:round}
 .core-node{fill:var(--signal)}
 .core-dot{fill:#6C4CF1}
@@ -264,7 +265,7 @@ main{display:block;padding-top:var(--header-h)}
 .values dt{font-family:var(--font-display);font-weight:500;color:var(--field-text)}
 .values dd{font-size:.9rem;color:var(--field-text-2)}
 .vision__tagline{margin-top:clamp(3rem,6vw,4.5rem);display:flex;align-items:center;gap:.9rem;font-family:var(--font-display);font-size:1.2rem;color:var(--field-text-2)}
-.vision__tagline svg{width:32px;height:32px;flex:none}
+.vision__tagline .logo{width:32px;height:32px;flex:none}
 @media (max-width:1100px){.verbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:900px){.vision__grid{grid-template-columns:1fr}}
 @media (max-width:600px){.verbs{grid-template-columns:1fr}}
@@ -594,7 +595,6 @@ main{display:block;padding-top:var(--header-h)}
 @media (max-width:860px){.v-grid,.v-cols,.tv-grid,.v-keygrid{grid-template-columns:1fr}.proofs{grid-template-columns:repeat(2,minmax(0,1fr))}.v-pager{grid-template-columns:1fr 1fr}.v-pager__all{display:none}}
 
 /* ===== v2: lotus brand, taglines, scenes, motion ===== */
-.logo{color:var(--field)}
 .brand .logo{width:38px;height:38px}
 .hero{position:relative;isolation:isolate}
 .hero__sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
@@ -605,7 +605,6 @@ main{display:block;padding-top:var(--header-h)}
 .rotator{display:inline-block;color:var(--signal);font-weight:500;transition:transform .3s ease,opacity .3s ease}
 .rotator.is-out{transform:translateY(-45%);opacity:0}
 .rotator.is-in{transform:translateY(45%);opacity:0;transition:none}
-.core-sun{fill:var(--signal)}
 .comet circle{fill:var(--signal)}
 .comet{transform-box:view-box;transform-origin:450px 380px}
 .marquee{position:relative;overflow:hidden;border-top:1px solid var(--field-line);margin-top:clamp(2rem,4vw,3rem);padding-block:.9rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
@@ -651,12 +650,6 @@ main{display:block;padding-top:var(--header-h)}
 .vision__top .vision__statement{margin-bottom:0}
 .lotus-art svg{display:block;width:100%;height:auto;overflow:visible}
 .la-halo{fill:none;stroke:var(--field-line-strong);stroke-width:1.5;stroke-dasharray:2 10;stroke-linecap:round}
-.la-ring{fill:none;stroke:#6C4CF1;stroke-width:5}
-.la-petal{stroke:#A08DF8;stroke-width:2;vector-effect:non-scaling-stroke;fill:#A08DF8;fill-opacity:.14;stroke-linejoin:round}
-.la-petal--c{stroke:#21D4C4;fill:#21D4C4;fill-opacity:.2}
-.la-sun{fill:#21D4C4}
-.la-water{fill:none;stroke:#21D4C4;stroke-width:2.5;stroke-linecap:round;opacity:.7}
-.draw{stroke-dasharray:1 1}
 .manifesto{overflow:hidden;padding-block:clamp(2.25rem,4.5vw,3.75rem);border-block:1px solid var(--field-line)}
 .manifesto__track{display:flex;align-items:center;gap:clamp(1.25rem,2.5vw,2.5rem);width:max-content}
 .manifesto__item{font-family:var(--font-display);font-weight:500;font-size:clamp(1.8rem,1.2rem + 2.6vw,3.5rem);letter-spacing:-.03em;white-space:nowrap;color:var(--field-text)}
@@ -684,9 +677,6 @@ main{display:block;padding-top:var(--header-h)}
   .ring--partner{animation:dashflow 40s linear infinite}
   .comet--outer{animation:spin 70s linear infinite}
   .comet--inner{animation:spin 46s linear infinite reverse}
-  .core-sun{animation:sunpulse 3.2s ease-in-out infinite}
-  .orbit.is-intro .petal{animation:bloom 1.3s cubic-bezier(.2,.7,.2,1) both;transform-box:fill-box;transform-origin:50% 100%}
-  .orbit.is-intro .petal--o{animation-delay:.35s}.orbit.is-intro .petal--i{animation-delay:.55s}.orbit.is-intro .petal--c{animation-delay:.75s}
   .sc .osc{transform-box:view-box;transform-origin:120px 330px;animation:osc 8s ease-in-out infinite alternate}
   .sc .beam{animation:beam 2s ease-in-out infinite}
   .sc .rip{transform-box:fill-box;transform-origin:center;animation:rip 2.4s ease-out infinite}
@@ -707,10 +697,9 @@ main{display:block;padding-top:var(--header-h)}
   .sc .spin{transform-box:view-box;transform-origin:120px 38px;animation:spin 10s linear infinite}
   .sc .tw{animation:tw 2.4s ease-in-out infinite}
   .sc .pin{animation:pin 2.7s ease-in-out infinite}
-  .lotus-art.was-seen .draw{animation:draw 2.2s cubic-bezier(.5,0,.2,1) var(--d,0s) both}
-  .lotus-art.was-seen .la-petal{animation:draw 2.2s cubic-bezier(.5,0,.2,1) var(--d,0s) both,fillin 1.2s ease calc(var(--d,0s) + 1.3s) both}
   .lotus-art .la-halo{animation:dashflow 40s linear infinite}
-  .lotus-art .la-sun{animation:sunpulse 3.2s ease-in-out infinite}
+  .lotus-art:not(.was-seen) .la-logo{opacity:0}
+  .lotus-art.was-seen .la-logo{animation:ring-in 1.2s cubic-bezier(.2,.7,.2,1) both;transform-box:fill-box;transform-origin:center}
   .fig .fx-flow{animation:fxflow 1.6s linear infinite}
   .fig .fx-pulse{transform-box:fill-box;transform-origin:center;animation:fxpulse 2.4s ease-out infinite}
   .fig .fx-flicker{transform-box:fill-box;transform-origin:50% 100%;animation:fxflick 1.3s ease-in-out infinite alternate}
@@ -730,8 +719,6 @@ main{display:block;padding-top:var(--header-h)}
 @keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
 @keyframes dashflow{to{stroke-dashoffset:-220}}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes sunpulse{0%,100%{opacity:1}50%{opacity:.5}}
-@keyframes bloom{from{transform:scale(.1);opacity:0}to{transform:none;opacity:1}}
 @keyframes osc{from{transform:rotate(-11deg)}to{transform:rotate(11deg)}}
 @keyframes beam{0%,100%{opacity:.3}50%{opacity:1}}
 @keyframes rip{from{transform:scale(.3);opacity:1}to{transform:scale(2.2);opacity:0}}
@@ -749,8 +736,6 @@ main{display:block;padding-top:var(--header-h)}
 @keyframes wave{0%{stroke-dashoffset:1}60%,100%{stroke-dashoffset:0}}
 @keyframes pop{0%,40%{transform:scale(0);opacity:0}55%,90%{transform:scale(1);opacity:1}100%{transform:scale(0);opacity:0}}
 @keyframes pin{0%{transform:translateY(-14px);opacity:0}20%{transform:translateY(0);opacity:1}30%{transform:translateY(-4px)}40%,85%{transform:translateY(0);opacity:1}100%{opacity:0}}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@keyframes fillin{from{fill-opacity:0}}
 @keyframes fxflow{to{stroke-dashoffset:-16}}
 @keyframes fxpulse{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.25);opacity:.2}}
 @keyframes fxflick{from{transform:scaleY(.94);fill-opacity:.1}to{transform:scaleY(1.05);fill-opacity:.32}}
@@ -790,7 +775,6 @@ main{display:block;padding-top:var(--header-h)}
 .ipc-comet{transform-box:view-box;transform-origin:180px 180px}
 .ipc-label{font:600 15px/1 var(--font-display);fill:#F5F6FA}
 .ipc-center{font:500 14px/1 var(--font-display);fill:#C9CBE0}
-.ipc .logo{color:#10142E}
 @media (prefers-reduced-motion:no-preference){
   .chain.anim::before{animation:chainflow 1.2s linear infinite}
   .chain.anim:not(.is-live)::before{animation-play-state:paused}
@@ -818,7 +802,7 @@ main{display:block;padding-top:var(--header-h)}
 <header class="site-header on-field">
   <div class="container site-header__inner">
     <a class="brand" href="#/" aria-label="Bhavishwa, home">
-      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="54" r="34" fill="none" stroke="#6C4CF1" stroke-width="6"/><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/><path fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/><path fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/><path fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/><path fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/></g><circle cx="50" cy="9" r="6" fill="#21D4C4"/><path d="M31 91Q50 97 69 91" fill="none" stroke="#21D4C4" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg>
+      <img class="logo" src="/assets/img/bhavishwa-logo.png" width="128" height="128" alt="" decoding="async">
       <span>Bhavishwa</span>
     </a>
     <nav class="site-nav" aria-label="Primary">
@@ -865,18 +849,7 @@ main{display:block;padding-top:var(--header-h)}
           <g id="orbit-stars"></g>
           <g id="orbit-trails"></g>
           <g class="core" aria-hidden="true">
-            <g transform="translate(375 302) scale(1.5)" style="color:var(--field)">
-              <circle class="core-ring" cx="50" cy="54" r="34" style="stroke-width:6"/>
-              <g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
-                <path class="petal petal--o" fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/>
-                <path class="petal petal--o" fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/>
-                <path class="petal petal--i" fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/>
-                <path class="petal petal--i" fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/>
-                <path class="petal petal--c" fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/>
-              </g>
-              <circle class="core-sun" cx="50" cy="9" r="6"/>
-              <path d="M31 91Q50 97 69 91" fill="none" stroke="#21D4C4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
-            </g>
+            <image class="core-logo" href="/assets/img/bhavishwa-logo-256.png" x="380" y="310" width="140" height="140"/>
           </g>
           <g id="orbit-nodes"></g>
         </svg>
@@ -995,7 +968,7 @@ main{display:block;padding-top:var(--header-h)}
         <span class="name-eq__op" aria-hidden="true">+</span>
         <div class="name-eq__term"><span class="deva" lang="hi">विश्व</span><span class="name-eq__latin">Vishwa</span><span class="name-eq__gloss">the world</span></div>
         <span class="name-eq__op" aria-hidden="true">=</span>
-        <div class="name-eq__term name-eq__term--result"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="54" r="34" fill="none" stroke="#6C4CF1" stroke-width="6"/><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/><path fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/><path fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/><path fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/><path fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/></g><circle cx="50" cy="9" r="6" fill="#21D4C4"/><path d="M31 91Q50 97 69 91" fill="none" stroke="#21D4C4" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg><span class="name-eq__latin">Bhavishwa</span><span class="name-eq__gloss">Building the world ahead</span></div>
+        <div class="name-eq__term name-eq__term--result"><img class="logo" src="/assets/img/bhavishwa-logo.png" width="128" height="128" alt="" decoding="async"><span class="name-eq__latin">Bhavishwa</span><span class="name-eq__gloss">Building the world ahead</span></div>
       </div>
     </div>
     <div class="container ladder-wrap">
@@ -1034,7 +1007,7 @@ main{display:block;padding-top:var(--header-h)}
           <text class="ipc-label" x="304" y="232" text-anchor="middle">Protect</text>
           <text class="ipc-label" x="180" y="354" text-anchor="middle">Distribute</text>
           <text class="ipc-label" x="56" y="232" text-anchor="middle">Grow</text>
-          <g transform="translate(145 131) scale(.7)"><circle cx="50" cy="54" r="34" fill="none" stroke="#6C4CF1" stroke-width="6"/><g stroke="#10142E" stroke-width="1.6" stroke-linejoin="round"><path fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/><path fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/><path fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/><path fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/><path fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/></g><circle cx="50" cy="9" r="6" fill="#21D4C4"/></g>
+          <image href="/assets/img/bhavishwa-logo.png" x="152" y="141" width="56" height="56"/>
           <text class="ipc-center" x="180" y="224" text-anchor="middle">Ideas and IP</text>
         </svg>
       </div>
@@ -1048,17 +1021,7 @@ main{display:block;padding-top:var(--header-h)}
         <div class="lotus-art anim" aria-hidden="true">
           <svg viewBox="0 0 320 320" focusable="false">
             <circle class="la-halo" cx="160" cy="172.8" r="146"/>
-            <circle class="la-ring draw" pathLength="1" cx="160" cy="172.8" r="108.8"/>
-            <g transform="scale(3.2)">
-              <path class="la-petal draw" pathLength="1" style="--d:.3s" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/>
-              <path class="la-petal draw" pathLength="1" style="--d:.3s" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/>
-              <path class="la-petal draw" pathLength="1" style="--d:.55s" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/>
-              <path class="la-petal draw" pathLength="1" style="--d:.55s" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/>
-              <path class="la-petal la-petal--c draw" pathLength="1" style="--d:.8s" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/>
-            </g>
-            <circle class="la-sun" cx="160" cy="28.8" r="12"/>
-            <path class="la-water draw" pathLength="1" style="--d:1s" d="M99 291Q160 310 221 291"/>
-            <path class="la-water draw" pathLength="1" style="--d:1.2s" d="M126 305Q160 314 194 305"/>
+            <image class="la-logo" href="/assets/img/bhavishwa-logo-256.png" x="51" y="64" width="218" height="218"/>
           </svg>
         </div>
       </div>
@@ -1086,7 +1049,7 @@ main{display:block;padding-top:var(--header-h)}
           </dl>
         </div>
       </div>
-      <p class="vision__tagline"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="54" r="34" fill="none" stroke="#6C4CF1" stroke-width="6"/><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/><path fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/><path fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/><path fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/><path fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/></g><circle cx="50" cy="9" r="6" fill="#21D4C4"/><path d="M31 91Q50 97 69 91" fill="none" stroke="#21D4C4" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg>Building the world ahead.</p>
+      <p class="vision__tagline"><img class="logo" src="/assets/img/bhavishwa-logo.png" width="128" height="128" alt="" decoding="async">Building the world ahead.</p>
     </div>
   </section>
 
@@ -1397,7 +1360,7 @@ main{display:block;padding-top:var(--header-h)}
 <footer class="site-footer on-field">
   <div class="container footer__grid">
     <div class="footer__brand">
-      <a class="brand" href="#/" aria-label="Bhavishwa, home"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="54" r="34" fill="none" stroke="#6C4CF1" stroke-width="6"/><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/><path fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/><path fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/><path fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/><path fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/></g><circle cx="50" cy="9" r="6" fill="#21D4C4"/><path d="M31 91Q50 97 69 91" fill="none" stroke="#21D4C4" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg><span>Bhavishwa</span></a>
+      <a class="brand" href="#/" aria-label="Bhavishwa, home"><img class="logo" src="/assets/img/bhavishwa-logo.png" width="128" height="128" alt="" decoding="async"><span>Bhavishwa</span></a>
       <p class="footer__tag">Bharat for Vishwa.</p>
       <p class="small">Building the world ahead. An innovation and indigenisation house, from space and quantum to bio, agri, chem and semiconductor tech. Pune, Maharashtra, India.</p>
     </div>
@@ -1418,7 +1381,7 @@ main{display:block;padding-top:var(--header-h)}
 <dialog id="menu" class="menu on-field" closedby="any" aria-label="Site menu">
   <div class="menu__inner container">
     <div class="menu__top">
-      <a class="brand" href="#/" aria-label="Bhavishwa, home"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="54" r="34" fill="none" stroke="#6C4CF1" stroke-width="6"/><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/><path fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/><path fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/><path fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/><path fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/></g><circle cx="50" cy="9" r="6" fill="#21D4C4"/><path d="M31 91Q50 97 69 91" fill="none" stroke="#21D4C4" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg><span>Bhavishwa</span></a>
+      <a class="brand" href="#/" aria-label="Bhavishwa, home"><img class="logo" src="/assets/img/bhavishwa-logo.png" width="128" height="128" alt="" decoding="async"><span>Bhavishwa</span></a>
       <button class="menu-close" type="button" id="menu-close">Close</button>
     </div>
     <nav aria-label="Site"><ul class="menu__list">
@@ -1694,7 +1657,7 @@ const ESSAYS = [
     "We are now looking for launch partners: rental businesses, housing societies, campuses and cities that want to make sharing the default."]}
 ];
 
-const LOGO = '<svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="54" r="34" fill="none" stroke="#6C4CF1" stroke-width="6"/><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path fill="#8F7AF7" d="M48 83C34 86 21 79 15 67C28 63 41 70 48 83Z"/><path fill="#8F7AF7" d="M52 83C66 86 79 79 85 67C72 63 59 70 52 83Z"/><path fill="#C2B6FC" d="M49 82C36 78 27 64 27 48C39 52 47 64 49 82Z"/><path fill="#C2B6FC" d="M51 82C64 78 73 64 73 48C61 52 53 64 51 82Z"/><path fill="#21D4C4" d="M50 83C38.5 68 40 44 50 20C60 44 61.5 68 50 83Z"/></g><circle cx="50" cy="9" r="6" fill="#21D4C4"/><path d="M31 91Q50 97 69 91" fill="none" stroke="#21D4C4" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg>';
+const LOGO = '<img class="logo" src="/assets/img/bhavishwa-logo.png" width="128" height="128" alt="" decoding="async">';
 
 const TAGLINES = [
   "Bharat for Vishwa.",
